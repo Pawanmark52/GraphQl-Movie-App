@@ -1,0 +1,157 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* APP BACKGROUND */
+body {
+  background: radial-gradient(circle at top, #141414, #000000);
+  color: #ffffff;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 60px 80px;
+}
+
+/* TITLE */
+h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* INPUT BAR */
+.input-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.input-bar input {
+  background: #1c1c1c;
+  border: 1px solid #333;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 6px;
+  outline: none;
+  width: 180px;
+  transition: border 0.2s ease;
+}
+
+.input-bar input:focus {
+  border-color: #e50914;
+}
+
+.input-bar button {
+  background: #e50914;
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.input-bar button:hover {
+  background: #f6121d;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+/* CARD */
+.card {
+  background: linear-gradient(180deg, #181818, #111);
+  border-radius: 10px;
+  padding: 18px;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* HOVER = NETFLIX LIFT */
+.card:hover {
+  transform: scale(1.06) translateY(-6px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9);
+  z-index: 10;
+}
+
+/* TEXT */
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.card p {
+  opacity: 0.7;
+  margin-bottom: 14px;
+}
+
+/* ACTIONS */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* BUTTONS */
+.actions button {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  color: white;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s ease;
+}
+
+.actions button:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* DELETE */
+.actions .delete {
+  flex: 0;
+  padding: 8px 10px;
+  background: rgba(229, 9, 20, 0.15);
+}
+
+.actions .delete:hover {
+  background: rgba(229, 9, 20, 0.35);
+}
+
+/* WATCHED STATE */
+.card.watched {
+  border: 1px solid rgba(229, 9, 20, 0.6);
+}
+
+.card.watched::after {
+  content: "WATCHED";
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #e50914;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .app {
+    padding: 40px 24px;
+  }
+}
